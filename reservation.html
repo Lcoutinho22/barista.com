@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barista Cafe - Formulario de reserva</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/css/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/vegas.min.css">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="reservation-page">
+    <main>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a href="index.html" class="navbar-brand d-flex align-items-center">
+                    <img src="/images/coffee-beans.png" alt="" class="navbar-brand-image img-fluid">
+                    Barista.com
+                </a>
+                <button class="navbar-toggler" ttype="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigaton">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-lg-auto">
+                        <li class="nav-item">
+                            <a href="index.html#section1" class="nav-link">Inicio</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="index.html#section2" class="nav-link">Sobre Nos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="index.html#section3" class="nav-link">Menu</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="index.html#section4" class="nav-link">Feedbacks</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a href="index.html#section5" class="nav-link">Contato </a>
+                        </li>
+                    </ul>
+
+                    <div class="ms-lg-3">
+                        <a href="reservation.html" class="btn custom-btn custom-border-btn">
+                            Reserve já
+                        <i class="fa-solid fa-arrow-up-right-from-square m-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <section class="booking-section section-padding">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 col-12 mx-auto">
+                        <div class="booking-form-wrap">
+                            <div class="row">
+                                <div class="col-lg-7 col-12 p-0">
+                                    <form action="#" method="post" role="form" class="custom-form booking-form">
+                                        <div class="text-center mb-4 pb-lg-2">
+                                            <em class="text-white">Preencha o formulário de reserva</em>
+                                            <h2 class="text-white">Reserve uma mesa</h2>
+                                        </div>
+
+                                        <div class="booking-form-body">
+                                            <div class="row">
+                                                <div class="col-lg-6 col-12">
+                                                    <input type="text" name="booking-form-name" id="booking-form-name" class="form-control" placeholder="Nome Completo" required>
+                                                </div>
+
+                                                <div class="col-lg-6 col-12">
+                                                    <input type="tel" name="booking-form-phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" required="" placeholder="Numero 032 99999-9999" class="form-control">
+                                                </div>
+
+                                                <div class="col-lg-6 col-12">
+                                                    <input type="time" name="booking-form-time" type="time" class="form-control" value="18:30">
+                                                </div>
+
+                                                <div class="col-lg-6 col-12">
+                                                    <input type="date" name="booking-form-date" id="booking-form-date" class="form-control" placeholder="Data" required="">
+                                                </div>
+
+                                                <div class="col-lg-12 col-12">
+                                                    <input type="number" name="booking-form-number" id="booking-fomr-number" class="form-control" placeholder="Numero da mesa" required="">
+
+                                                    <textarea name="booking-form-message" class="form-control" rows="3" id="booking-form-message" placeholder="Comentário"></textarea>
+
+                                                    <div class="col-lg-4 col-md-10 col-8 mx-auto mt-2">
+                                                        <button class="form-control" type="submit">Enviar</button>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                                
+                                <div class="col-lg-5 col-12 p-0">
+                                    <div class="booking-form-image-wrap">
+                                        <img src="/images/barman-with-fruits.jpg" alt="" class="booking-form-image imf-fluid">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-4 col-12 me-auto">
+                        <em class="text-white d-block mb-4">Onde nos encontrar ?</em>
+
+                        <strong class="text-white">
+                            <i class="fa-solid fa-location-dot me-2"></i>
+                            Juiz de fora, Minas Gerais, Brasil
+                        </strong>
+
+                        <ul class="social-icon mt-4">
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link">
+                                    <i class="fa-brands fa-facebook"></i>
+                                </a>
+                            </li>
+
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link">
+                                    <i class="fa-brands fa-instagram"></i>
+                                </a>
+                            </li>
+
+                            <li class="social-icon-item">
+                                <a href="#" class="social-icon-link">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-12 mt-4 mb-3 mt-lg-0 mb-lg-0">
+                        <em class="text-white d-block mb-4">Contato</em>
+                        <p class="d-flex mb-1">
+                            <strong class="me-2">Telefone:</strong>
+                            <a href="tel: 32 99999-9999" class="site-footer-link">
+                                (32) 99999-9999
+                            </a>
+                        </p>
+
+                        <p class="d-flex">
+                            <strong class="me-2">Email:</strong>
+                            <a href="mailton:info@gmail.com" class="site-footer-link">
+                                hello@barista.com
+                            </a>
+                        </p>
+                    </div>
+
+                    <div class="col-lg-5 col-12">
+                        <em class="text-white d-block mb-4">Horário de funcionamento</em>
+
+                        <ul class="opening-hours-list">
+                            <li class="d-flex">
+                                Segunda - Sexta
+                                <span class="underline"></span>
+                                <strong>9:00 ás 18:00</strong>
+                            </li>
+
+                            <li class="d-flex">
+                                Sabado
+                                <span class="underline"></span>
+                                <strong>11:00 ás 16:30</strong>
+                            </li>
+
+                            <li class="d-flex">
+                                Domingo
+                                <span class="underline"></span>
+                                <strong>Fechado</strong>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-8 col-12 mt-4">
+                        <p class="copyright-text mb-0">Copyright &copy; Barista Café 2025</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </main>
+    
+    <script src="/js/jquery.min.js"></script>
+    <script src="/js/bootstrap.min.js"></script>
+    <script src="/js/jquery.sticky.js"></script>
+    <script src="/js/scroll.js"></script>
+    <script src="/js/vegas.min.js"></script>
+    <script src="/js/custom.js"></script>
+</html>
